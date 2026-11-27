@@ -17,7 +17,8 @@ const OUTPUT_PATH = "/output/entry.txt";
 // the pacing: the reader is meant to slow down.
 const PARAGRAPHS: string[] = [
   "Thank you for the ones you did not choose.",
-  "You read them all the way through anyway — the clumsy ones, the ones that tried too hard, the ones that gave up halfway. Nobody thanks you for those. The winners get their moment. The rest get your quiet minute, and then they are gone, and you turn the page as if each one still deserved your whole attention.",
+  "You read them all the way through anyway — the clumsy ones, the ones that tried too hard, the ones that gave up halfway. Nobody thanks you for those.",
+  "The winners get their moment. The rest get your quiet minute, and then they are gone, and you turn the page as if each one still deserved your whole attention.",
   "It did. You knew it did.",
   "So let this page ask for nothing. Just one small, true thing, said out loud: you were kind to the ones nobody will ever see.",
   "That kindness was the whole day. Thank you for spending it the way you did.",
